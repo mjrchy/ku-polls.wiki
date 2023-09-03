@@ -1,6 +1,6 @@
-1. Admin can add and edit the polls question and choices in each question.
-2. Users can view all polls questions and choose any published questions to vote.
-3. Users can select the choices by radio buttons and click vote to submit the voting choice.
-4. After voting the polls, the application will show the results of that polls question.
-5. Users can vote many questions.
-6. Users can't vote the question which publish in the future or isn't publish yet.
+1. Admins can add and edit poll questions and choices for each question.
+2. Users can view all poll questions and choose any published question to vote on.
+3. Users can select choices using radio buttons and click "vote" to submit their choice.
+4. After voting in the poll, the application will display the results of that poll question.
+5. Users can vote on multiple questions.
+6. Users cannot vote on questions that are scheduled for the future or have not yet been published.
