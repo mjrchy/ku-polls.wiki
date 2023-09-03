@@ -13,6 +13,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 
 ## Milestones
 | Iterations | Features |
+|:--------------------------------------|--------------------|
 | 1          | Application displays all published questions in the first page. |
 |            | Application displays the questions and choices after the users select the polls. |
 |            | Application displays the results of voting. |
