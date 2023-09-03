@@ -1,18 +1,11 @@
 ## Background
-KU staff and students often want to conduct polls or surveys within KU, or within a unit or organization at KU. The polls or surveys provide input for making decisions, planning events, and learning others' preferences and ideas, but they aren't critical (like voting for a representative).
-
-The most common poll/survey questions are multiple choice, where the poll taker selects a choice from a list of choices.
+   Within the KU community, there is a frequent need to conduct polls and surveys for various purposes, such as decision-making, event planning, and gathering preferences and ideas. These surveys are valuable for obtaining input but are not as crucial as official voting processes. Typically, these polls involve multiple-choice questions where participants select an option from a list.
 
 ## Vision
-For the KU community who want to conduct surveys and polls open to the community, KU Polls is an easy to use web application that enables people to create or participate in poll and surveys, and view or modify one's choice any time during the polling period.
-
-Our application has a simple procedure for creating polls, and allows everyone to see the results of a poll or survey.
+   We aim to provide an easy-to-use web application called KU Polls for the KU community. This application will enable individuals to create and participate in polls and surveys that are open to the community. Participants can also modify their choices at any time during the polling period. KU Polls will simplify the process of creating polls and allow everyone to access the poll results.
 
 ## Main Features
-1. An authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
-2. Authenticated users can submit a response to any poll question during the polling period.
-3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
-4. No responses or change to a response are allowed after a poll's end date.
-5. Poll questions are not visible before a poll's starting date.
-6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll.
-7. Voting may be restricted to people with a KU login.
+1. The main features of KU Polls include the ability for authorized users to create polls or surveys with multiple-choice questions and optional start and end dates.
+2. Authenticated users can submit responses, review and modify them during the polling period, with no changes allowed after the poll's end date. 
+3. Questions remain hidden until the start date, and results are viewable by anyone after that date
+4. Authorized users with a KU login can vote, with the option to restrict voting access to this group.
