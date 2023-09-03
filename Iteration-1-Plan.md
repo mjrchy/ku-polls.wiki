@@ -19,3 +19,10 @@ Creating the application named 'KU Polls' where users can vote on any questions 
 6. Users cannot vote on questions that are scheduled for the future or have not yet been published.
 
 ## Acceptance Criteria
+
+1. The application can run.
+2. The application passes all unit tests.
+3. Each page of the application looks nice and is user-friendly.
+4. Users can vote in the polls and view the results of each choice after voting.
+5. The application will not display the question before the start date or after the end date.
+6. The polls can only be modified by the admin.
