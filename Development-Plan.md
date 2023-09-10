@@ -10,9 +10,8 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |                | After voting the polls, the application will show the results of that polls question. |
 |                | Users can vote many questions.|
 |                | Users can't vote the question which publish in the future or isn't publish yet.|
-|               |   Users can view all poll questions which current date and time between published date and end date.
-|               | Users can view the result and click back to main page.|   
-|               | Users can vote only 1 poll questions.|   
+|  2             |   Users can view all poll questions which current date and time between published date and end date.
+|               | Users can view the result and click back to main page.|    
 |               | Users can access the main page by the actual url.|   
 |               | Visitor can view results without voting.|   
 |               | Questions can be added without published date and end date.|   
