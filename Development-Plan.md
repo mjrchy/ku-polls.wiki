@@ -17,6 +17,14 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 | 1          | Application displays all published questions in the first page. |
 |            | Application displays the questions and choices after the users select the polls. |
 |            | Application displays the results of voting. |
+| 2         |Visitor can view results without voting.
+|           |Application can be accessed the main page by the actual url.|
+|           |Questions can be added without published date and end date.|
+|           |Users can vote only 1 poll questions.|
+|           |Application displays only questions which current date and time between published date and end date.|
+|           |Users can view the result and click back to main page.|
+|           |Users can access the main page by the actual url.|
+
 
 ## Technology and Tools
 
@@ -26,3 +34,4 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 4. GitHub Wiki: GitHub Wiki is used for creating and maintaining project documentation.
 5. GitHub Project: GitHub Projects facilitates task management, offering task boards for visualizing progress.
 6. VSCode: is a preferred code editor due to its extensibility and features.
+7. Python-decouple: externalize configuration data.
