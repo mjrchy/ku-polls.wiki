@@ -13,10 +13,9 @@ In Iteration 2 of the 'KU Polls' application, our primary goal is to add an end 
 
 1. Users can view all poll questions which current date and time between published date and end date.
 2. Users can view the result and click back to main page.
-3. Users can vote only 1 poll questions.
-4. Users can access the main page by the actual url.
-5. Visitor can view results without voting.
-6. Questions can be added without published date and end date.
+3. Users can access the main page by the actual url.
+4. Visitor can view results without voting.
+5. Questions can be added without published date and end date.
 
 ## Acceptance Criteria
 
