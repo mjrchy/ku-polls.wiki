@@ -28,12 +28,12 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |            | Application displays the questions and choices after the users select the polls. |
 |            | Application displays the results of voting. |
 | 2         |Visitor can view results without voting.
-|           |Application can be accessed the main page by the actual url.|
-|           |Questions can be added without published date and end date.|
-|           |Users can vote only 1 poll questions.|
-|           |Application displays only questions which current date and time between published date and end date.|
-|           |Users can view the result and click back to main page.|
-|           |Users can access the main page by the actual url.|
+||Adding new feature.|
+||Developing the application.|
+||Write Unit tests.|
+||Improve navigation in the application.|
+||Customizing the application to make it visually appealing.|
+||Completing iteration 2.|
 | 3         |Planning the iteration 3.|
 |           |Create domain model.|
 |           |Adding new features of iteration 3.|
