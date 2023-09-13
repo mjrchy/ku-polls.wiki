@@ -24,9 +24,12 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 ## Milestones
 | Iterations | Features |
 |:--------------------------------------|--------------------|
-| 1          | Application displays all published questions in the first page. |
-|            | Application displays the questions and choices after the users select the polls. |
-|            | Application displays the results of voting. |
+| 1          | Creating the application "KU Polls."|
+|            |Developing the application following the Django tutorial.|
+|            |Implementing Django tutorial parts 1 to 6.|
+|            |Adding well-crafted poll questions.|
+|            |Customizing the application to make it visually appealing.|
+|            |Completing iteration 1.
 | 2          |Adding new feature.|
 |            |Developing the application.|
 |            |Write Unit tests.|
