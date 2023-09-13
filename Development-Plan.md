@@ -34,7 +34,12 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           |Application displays only questions which current date and time between published date and end date.|
 |           |Users can view the result and click back to main page.|
 |           |Users can access the main page by the actual url.|
-| 3         |                                   |
+| 3         |Planning the iteration 3.|
+|           |Create domain model.|
+|           |Adding new features of iteration 3.|
+|           |Write Unit tests.|
+|          |Customize the new page of the application.|
+|          |Completing iteration 3.|                             
 
 ## Technology and Tools
 
