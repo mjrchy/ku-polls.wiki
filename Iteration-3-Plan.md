@@ -17,5 +17,9 @@ In KU Polls Iteration 3, the main goal is to enable authenticated visitors  to v
 - To participate in a poll, visitors must be authenticated, but any visitor can browse the list of accessible polls and observe the current voting outcomes.
 
 ## Acceptance Criteria
+1. The application can run.
+2. The application passes all unit tests.
+3. Visitors must log in or create an account to vote, and users have the ability to log in and log out.
+4. Authenticated visitors can vote once per poll question, review their past votes, and modify and resubmit their votes during the polling period.
 
 
