@@ -15,6 +15,11 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |               | Users can access the main page by the actual url.|   
 |               | Visitor can view results without voting.|   
 |               | Questions can be added without published date and end date.|   
+| 3             | Each authenticated visitor is granted one vote for each poll question.|
+|               |A user has the ability to review their prior vote on a poll.|
+|               |Users are allowed to modify their choice for a poll question and submit it again within the polling timeframe.|
+|               |Visitors have the option to log in and log out.|
+|               |To participate in a poll, visitors must be authenticated, but any visitor can browse the list of accessible polls and observe the current voting outcomes.|
 
 ## Milestones
 | Iterations | Features |
@@ -29,7 +34,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           |Application displays only questions which current date and time between published date and end date.|
 |           |Users can view the result and click back to main page.|
 |           |Users can access the main page by the actual url.|
-
+| 3         |                                   |
 
 ## Technology and Tools
 
