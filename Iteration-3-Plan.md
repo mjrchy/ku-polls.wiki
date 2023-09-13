@@ -2,6 +2,12 @@
 In KU Polls Iteration 3, the main goal is to enable authenticated visitors  to vote once per poll question, view their previous votes, and change/resubmit their choices during the polling period. Additionally, a user-friendly login/logout system will be implemented, with the requirement that visitors must be authenticated to vote while still allowing all visitors to access the list of available polls and voting results.
 
 ## Milestone
+1. Planning the iteration 3.
+2. Create domain model.
+3. Adding new features of iteration 3.
+4. Write Unit tests.
+5. Customize the new page of the application.
+6. Completing iteration 3.
 
 ## Features
 - Each authenticated visitor is granted one vote for each poll question.
