@@ -27,13 +27,12 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 | 1          | Application displays all published questions in the first page. |
 |            | Application displays the questions and choices after the users select the polls. |
 |            | Application displays the results of voting. |
-| 2         |Visitor can view results without voting.
-||Adding new feature.|
-||Developing the application.|
-||Write Unit tests.|
-||Improve navigation in the application.|
-||Customizing the application to make it visually appealing.|
-||Completing iteration 2.|
+| 2          |Adding new feature.|
+|            |Developing the application.|
+|            |Write Unit tests.|
+|            |Improve navigation in the application.|
+|            |Customizing the application to make it visually appealing.|
+|            |Completing iteration 2.|
 | 3         |Planning the iteration 3.|
 |           |Create domain model.|
 |           |Adding new features of iteration 3.|
