@@ -10,11 +10,13 @@ In KU Polls Iteration 3, the main goal is to enable authenticated visitors  to v
 6. Completing iteration 3.
 
 ## Features
-- Each authenticated visitor is granted one vote for each poll question.
-- A user has the ability to review their prior vote on a poll.
-- Users are allowed to modify their choice for a poll question and submit it again within the polling timeframe.
-- Visitors have the option to log in and log out.
-- To participate in a poll, visitors must be authenticated, but any visitor can browse the list of accessible polls and observe the current voting outcomes.
+1. A visitor must authenticate (login) to submit a vote or change their vote(s).
+2. An authenticated user is allowed to cast only one vote per poll.
+3. Users have the ability to change their vote on a poll during the voting period, and their new vote will replace their previous choice.
+4. When a user revisits a poll they've already voted on, the list of choices displays their previous selection, often marked by a pre-selected radio button.
+5. Upon submitting a vote, users receive a visual confirmation, typically in the form of a message on the following page.
+6. Visitors have the option to log in and log out.
+7. Links for "Login" or "Logout" are consistently displayed on most or all web pages, often following best practices in user interface design, such as placing them in a common header or sidebar.
 
 ## Acceptance Criteria
 1. The application can run.
