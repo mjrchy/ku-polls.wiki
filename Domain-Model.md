@@ -1,4 +1,7 @@
+## UML Class Diagram
 ![](https://github.com/mjrchy/ku-polls/blob/iteration3/Domain%20Model%20UML.jpg)
+
+## Explanation
 |New Feature|New Logic|
 |-----------|---------| 
 |1. A visitor must authenticate (login) to submit only 1 vote or change their vote(s).|use django.contrib.authenUser for user authentication.|
