@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/1VdalabDrz_gd_hKmzL5ivn8ZL8cPEime/view?usp=sharing)
+![](https://github.com/mjrchy/ku-polls/blob/iteration3/Domain%20Model%20UML.jpg)
 |New Feature|New Logic|
 |-----------|---------| 
 |1. A visitor must authenticate (login) to submit only 1 vote or change their vote(s).|use django.contrib.authenUser for user authentication.|
