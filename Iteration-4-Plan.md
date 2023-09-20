@@ -6,4 +6,4 @@ The objective of this iteration is to produce a good quality app that others can
 ## Features
 1. List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest
 
-## Acceptance Criterial
+## Acceptance Criteria
