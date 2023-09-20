@@ -2,12 +2,13 @@
 In Iteration 2 of the 'KU Polls' application, our primary goal is to add an end date to polls, improve navigation and page layout, externalize data for security and portability, and automate running tests. This iteration will enhance the user experience, ensure data integrity, and provide better code maintainability.
 
 ## Milestone
-1. Adding new feature.
-2. Developing the application.
-3. Write Unit tests.
-4. Improve navigation in the application
-5. Customizing the application to make it visually appealing.
-6. Completing iteration 1.
+1. Planning iteration 2
+2. Adding new feature.
+3. Developing the application.
+4. Write Unit tests.
+5. Improve navigation in the application
+6. Customizing the application to make it visually appealing.
+7. Completing iteration 2.
 
 ## Features
 
