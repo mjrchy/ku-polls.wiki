@@ -20,6 +20,17 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |               |Users are allowed to modify their choice for a poll question and submit it again within the polling timeframe.|
 |               |Visitors have the option to log in and log out.|
 |               |To participate in a poll, visitors must be authenticated, but any visitor can browse the list of accessible polls and observe the current voting outcomes.|
+|4              |List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.|
+
+## Features
+1. List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.
+
+## Acceptance Criteria
+1.The application can run.
+2.The application passes all unit tests.
+3.Each page of the application looks nice and is user-friendly.
+4.Users can vote in the polls and view the results of each choice.
+5.The application will not display the question before the start date or after the end date.
 
 ## Milestones
 | Iterations | Features |
@@ -36,12 +47,18 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |            |Improve navigation in the application.|
 |            |Customizing the application to make it visually appealing.|
 |            |Completing iteration 2.|
-| 3         |Planning the iteration 3.|
-|           |Create domain model.|
-|           |Adding new features of iteration 3.|
-|           |Write Unit tests.|
-|          |Customize the new page of the application.|
-|          |Completing iteration 3.|                             
+| 3          |Planning the iteration 3.|
+|            |Create domain model.|
+|            |Adding new features of iteration 3.|
+|            |Write Unit tests.|
+|            |Customize the new page of the application.|
+|            |Completing iteration 3.|    
+|4           |Planning iteration 4|
+|            |Adding new feature.|
+|            |Review and revise the poll questions.|
+|            |Create a Markdown file Installation.md.|
+|            |Test your installation instructions.|
+|            |Completing iteration 4.|                         
 
 ## Technology and Tools
 
@@ -52,3 +69,4 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 5. GitHub Project: GitHub Projects facilitates task management, offering task boards for visualizing progress.
 6. VSCode: is a preferred code editor due to its extensibility and features.
 7. Python-decouple: externalize configuration data.
+8. flake8: is for cleaning up all codes in the application.
