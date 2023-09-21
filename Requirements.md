@@ -14,3 +14,4 @@
 14. Users are allowed to modify their choice for a poll question and submit it again within the polling timeframe.
 15. Visitors have the option to log in and log out.
 16. To participate in a poll, visitors must be authenticated, but any visitor can browse the list of accessible polls and observe the current voting outcomes.
+17. List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.
