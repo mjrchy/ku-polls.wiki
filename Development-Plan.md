@@ -22,16 +22,6 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |               |To participate in a poll, visitors must be authenticated, but any visitor can browse the list of accessible polls and observe the current voting outcomes.|
 |4              |List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.|
 
-## Features
-1. List of polls displays all published polls, not just newest polls. Polls are sorted by date, from newest to oldest.
-
-## Acceptance Criteria
-1.The application can run.
-2.The application passes all unit tests.
-3.Each page of the application looks nice and is user-friendly.
-4.Users can vote in the polls and view the results of each choice.
-5.The application will not display the question before the start date or after the end date.
-
 ## Milestones
 | Iterations | Features |
 |:--------------------------------------|--------------------|
